@@ -1,1 +1,1 @@
-Welcome to the PixelArt wiki!
+# Welcome to the PixelArt wiki!
